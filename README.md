@@ -37,10 +37,6 @@ A simple **Guess the Number** game built using HTML, CSS, and JavaScript.
 3. Open `index.html` in your browser.
 4. Start guessing!
 
-## 📸 Preview
-
-You can add a screenshot of the game here later.
-
 ## 👨‍💻 Author
 
 **Uthamp**
